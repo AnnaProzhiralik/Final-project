@@ -1,0 +1,17 @@
+﻿body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff3e6;
+    text-align: center;
+    padding: 40px;
+}
+
+h2 {
+    color: #444;
+    margin-bottom: 20px;
+}
+
+iframe {
+    border: 3px solid #ff6600;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+}
